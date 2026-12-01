@@ -1,3 +1,5 @@
+![MuseAi](docs/header.png)
+
 # Muse AI Moods
 
 <img width="896" height="504" alt="Muse AI Moods commercial - large GIF" src="https://github.com/user-attachments/assets/6a17eacd-2190-40b3-8a7d-634ab1126937" />
