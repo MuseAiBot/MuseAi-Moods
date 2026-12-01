@@ -1,3 +1,13 @@
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Moods&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Moods banner" />
+# MuseAi-Moods
+> Muse AI Moods A playful static website that turns the held Muse AI Moods record into an animated, shareable set of five color-coded HTML pages.
+![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
+![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
+![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
+</div>
+---
+
 ![MuseAi](docs/header.png)
 
 # Muse AI Moods
