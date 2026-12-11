@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+type: software
+title: MuseAi-Moods
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Muse AI Moods A playful static website that turns the held Muse AI Moods record into an animated, shareable set of five color-coded HTML pages."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-Moods"
+url: "https://museaibot.github.io/MuseAi-Moods/"
+license: MIT
+keywords:
+  - moods
+  - muse-ai
+  - museaibot
