@@ -1,5 +1,7 @@
 <div align="center">
 # MuseAi-Moods
+
+![Moods](assets/hero.svg)
 > Muse AI Moods A playful static website that turns the held Muse AI Moods record into an animated, shareable set of five color-coded HTML pages.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
